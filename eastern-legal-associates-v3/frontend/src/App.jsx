@@ -20,7 +20,7 @@ import {
   UserCheck
 } from 'lucide-react';
 
-const API_BASE = 'http://localhost:5000/api';
+const API_BASE = 'http://https://eastern-legal-website.onrender.com/api';
 
 const DEFAULT_PRACTICE_AREAS = [
   {
