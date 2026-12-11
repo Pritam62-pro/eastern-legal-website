@@ -35,44 +35,44 @@ app.get('/api/firm-info', (req, res) => {
       {
         id: 'civil-litigation',
         title: 'Civil & Commercial Litigation',
-        shortDesc: 'High Court at Calcutta, property & contract suits.',
+        tagline: 'High Court at Calcutta & Commercial Courts',
         summary:
-          'Representation before the Hon’ble High Court at Calcutta, District Courts, and Commercial Tribunals in complex civil suits, injunctions, and contractual disputes.'
+          'Representation before the Hon’ble High Court at Calcutta, District Courts, and Commercial Tribunals in complex civil suits, injunctions, specific performance, and contractual disputes.'
       },
       {
         id: 'criminal-defense',
         title: 'Criminal Defense & Bail Matters',
-        shortDesc: 'Anticipatory bail, CrPC/BNSS defense & trial advocacy.',
+        tagline: 'Anticipatory Bail, BNSS & Trial Advocacy',
         summary:
-          'Anticipatory bail, regular bail, quashing petitions under BNSS / Section 482 CrPC, and trial advocacy across Kolkata and West Bengal courts.'
+          'Anticipatory bail, regular bail, quashing petitions under BNSS / Section 482 CrPC, and trial defense across Kolkata, Barasat, and West Bengal courts.'
       },
       {
         id: 'property-real-estate',
-        title: 'Property & Real Estate Law',
-        shortDesc: 'Due diligence, conveyance deeds, mutation & partition.',
+        title: 'Property, Land & Real Estate Law',
+        tagline: 'Title Due Diligence, Deeds & Partition',
         summary:
-          'Title verification, deed drafting, mutation, partition suits, RERA compliance, and landlord-tenant dispute resolution.'
+          'Chain deed verification, conveyance drafting, mutation, partition suits, RERA matters, and landlord-tenant dispute resolution.'
       },
       {
         id: 'writ-constitutional',
         title: 'Constitutional & Writ Jurisdiction',
-        shortDesc: 'Article 226 writ petitions & administrative law.',
+        tagline: 'Article 226 Petitions before High Court',
         summary:
-          'Filing and arguing Writ Petitions under Article 226 before the High Court at Calcutta against administrative and statutory actions.'
+          'Filing and arguing Writ Petitions under Article 226 before the High Court at Calcutta concerning service, municipal, and statutory rights.'
       },
       {
         id: 'corporate-advisory',
         title: 'Corporate & Regulatory Advisory',
-        shortDesc: 'Business structuring, MSME recovery & arbitration.',
+        tagline: 'Contracts, MSME Recovery & Arbitration',
         summary:
-          'Business incorporation, commercial contracts, MSME dispute resolution, arbitration, and statutory compliance.'
+          'Business incorporation, commercial agreements, MSME dispute resolution, arbitration, and statutory compliance.'
       },
       {
         id: 'family-matrimonial',
         title: 'Family & Matrimonial Law',
-        shortDesc: 'Mutual divorce, custody, probate & succession.',
+        tagline: 'Divorce, Custody, Probate & Succession',
         summary:
-          'Sensitive and confidential counsel for mutual consent divorce, maintenance, child custody, probate, and succession certificates.'
+          'Confidential legal counsel in mutual consent divorce, maintenance, child custody, probate, and succession certificates.'
       }
     ]
   });
