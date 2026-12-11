@@ -188,11 +188,30 @@ export default function App() {
       .catch(() => {});
   }, []);
 
+  // Browser-er Back button click korle HOME page-e fire jabe
+  useEffect(() => {
+    window.history.replaceState({ page: 'HOME' }, '', '#home');
+
+    const handlePopState = () => {
+      setActivePage('HOME');
+      setMenuOpen(false);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+
+    window.addEventListener('popstate', handlePopState);
+    return () => window.removeEventListener('popstate', handlePopState);
+  }, []);
+
   const navigateTo = (pageKey, preselectPractice = null) => {
     setActivePage(pageKey);
     setMenuOpen(false);
     if (preselectPractice) {
       setConsultForm((prev) => ({ ...prev, practiceArea: preselectPractice }));
+    }
+    if (pageKey === 'HOME') {
+      window.history.pushState({ page: 'HOME' }, '', '#home');
+    } else {
+      window.history.pushState({ page: pageKey }, '', `#${pageKey.toLowerCase()}`);
     }
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
